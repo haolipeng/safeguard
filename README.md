@@ -1,3 +1,5 @@
+# Notice: This project has been migrated to [AtomGit](https://atomgit.com/openeuler/safeguard)
+
 # 通知: 本项目已经正式迁移至 [AtomGit](https://atomgit.com/openeuler/safeguard) 平台
 
 # safeguard: Linux security audit, control, and behavior analysis tools based on KRSI(eBPF+LSM)
